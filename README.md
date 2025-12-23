@@ -1,5 +1,5 @@
 # 💫 About Me:
-Second-year computer eng. @UCSC<br>
+Third-year computer eng. @UCSC<br>
 
 
 # 💻 Tech Stack:
