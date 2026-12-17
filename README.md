@@ -16,4 +16,4 @@ Expected to graduate in **June 2027** and am looking for opportunities in FPGA d
 
 At UCSC’s AIEA Lab, I studied reinforcement learning and tracked how an agent’s performance changed across runs in a driving simulation. I’m also a member of the Society of Hispanic Professional Engineers.
 
-[LinkedIn](https://www.linkedin.com/in/adrianl-/) · [Email me](mailto:lopez712004@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/adrianl-/) · [Email me](mailto:lopez712004@gmail.com) · [Personal Website](https://adrian0471.github.io/#top)
