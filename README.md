@@ -2,7 +2,7 @@
 
 Studying **Computer Engineering** at UC Santa Cruz with a minor in Electrical Engineering. Interested in hardware verification.
 
-I expect to graduate in **June 2027** and am looking for opportunities in FPGA design, verification and embedded systems.
+Expected to graduate in **June 2027** and am looking for opportunities in FPGA design, verification and embedded systems.
 
 ## Projects
 
