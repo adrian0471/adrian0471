@@ -1,27 +1,19 @@
-# 💫 About Me:
-Third-year computer eng. @UCSC<br>
+# Hi, I’m Adrian Lopez
 
+I study **Computer Engineering** at UC Santa Cruz, with a minor in Electrical Engineering. I’m especially interested in hardware verification. I like tracing a problem from a waveform or a sensor reading back to the logic that caused it.
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AssemblyScript](https://img.shields.io/badge/assembly%20script-%23000000.svg?style=for-the-badge&logo=assemblyscript&logoColor=white)
+I expect to graduate in **June 2027** and am looking for opportunities in FPGA design, verification and embedded systems.
 
+## Selected projects
 
----
-[![](https://visitcount.itsvg.in/api?id=adrian0471&icon=0&color=0)](https://visitcount.itsvg.in)
+| Project | What I worked on |
+| --- | --- |
+| **FPGA VGA runner** | Built a lane-switching game in Verilog on a Basys 3. I wrote testbenches and inspected waveforms to check state transitions and input timing. |
+| **Autonomous robot** | Developed embedded C state machines for a team robot on a PIC32. I combined sensor readings with motor control to follow a line, recover from collisions and feed ping-pong balls. |
+| **[BattleBoats](https://github.com/adrian0471/BattleBoats-Game)** | Built a two-player STM32 game in C with a UART protocol, checksums and module tests. |
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Beyond the bench
 
-<!--
-**adrian0471/adrian0471** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+At UCSC’s AIEA Lab, I studied reinforcement learning and tracked how an agent’s performance changed across runs in a driving simulation. I’m also a member of the Society of Hispanic Professional Engineers.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://www.linkedin.com/in/adrianl-/) · [Email me](mailto:lopez712004@gmail.com)
