@@ -8,8 +8,8 @@ Expected to graduate in **June 2027** and am looking for opportunities in FPGA d
 
 | Project | What I worked on |
 | --- | --- |
-| **Subway Surfer FPGA VGA Game** | Built a Subway Surfers inspired game in Verilog on a Basys 3 FPGA board. |
-| **Autonomous robot** | Implemented hierarchical state machines (HSMs) in embedded C on a PIC32 to combine motor commands and sensor inputs for line detection, collision detection and automated shooting. |
+| **[Subway Surfer FPGA VGA Game](https://github.com/adrian0471/subway-surfer-fpga-vga)** | Built a Subway Surfers inspired game in Verilog on a Basys 3 FPGA board. |
+| **[Autonomous robot](https://github.com/adrian0471/mechatronics-robot)** | Implemented hierarchical state machines (HSMs) in embedded C on a PIC32 to combine motor commands and sensor inputs for line detection, collision detection and automated shooting. |
 | **[BattleBoats](https://github.com/adrian0471/BattleBoats-Game)** | Built a two player STM32 game in C with a UART protocol, checksums and module tests. |
 
 ## Beyond the bench
